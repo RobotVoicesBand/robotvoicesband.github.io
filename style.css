@@ -23,10 +23,19 @@ h2{
 }
 a{
     font-family: web;
-    size: 39.53;
-    color:#d02019 ;
-    text-decoration: none;
+    font-size: 1.87vw;
+    letter-spacing: 0.18vw;
+    line-height: 2.23vw;
+    color: #DB2422;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    cursor: pointer;
+    }    
+a:hover{
+        opacity: 0.5;
 }
+
 p{
     font-family: web;
 }
