@@ -29,7 +29,7 @@ a{
     color: #DB2422;
     font-optical-sizing: auto;
     font-weight: 600;
-    font-style: normal;
+    text-decoration: none;
     cursor: pointer;
     }    
 a:hover{
