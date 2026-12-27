@@ -1,5 +1,5 @@
 @font-face {
-    font-family: "Main";
+    font-family: "main";
     src: url(main.ttf);
 }
 
@@ -11,9 +11,9 @@ body{
 }
 
 h1{
-    font-family: "Main";
+    font-family: "main";
 }
 
 h2{
-    font-family: "Main";
+    font-family: "main";
 }
