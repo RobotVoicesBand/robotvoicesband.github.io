@@ -1,10 +1,10 @@
 @font-face{
-      font-family: "main";
+      font-family: main;
     src: url(./fonts/Main.ttf);
   
 }
 @font-face{
-    font-family: "web";
+    font-family: web;
     src: url(./fonts/Web.ttf);
  
 }
@@ -17,14 +17,14 @@ body{
 }
 
 h1{
-    font-family: "main";
+    font-family: main;
 
 }
 
 h2{
-    font-family: "main";
+    font-family: main;
 }
 
 p{
-    font-family: "web";
+    font-family: web;
 }
