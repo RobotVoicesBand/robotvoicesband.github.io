@@ -49,3 +49,11 @@ th{
 ld{
     font-family: web;
 }
+header{
+      margin: 0px auto -1px;
+        text-align: center;
+        width: 100%;
+        background: #000;
+        overflow: hidden;
+        padding-top: 3.88vw;
+}
