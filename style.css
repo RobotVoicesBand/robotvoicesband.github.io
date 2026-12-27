@@ -1,12 +1,9 @@
 @font-face {
-    font-family: 'Main';
+    font-family: "Main";
     src: url(main.ttf);
 }
 
 h1{
     color: pink;
-}
-
-h1,{
-    font-family: "Main"
+    font-family: "main";
 }
