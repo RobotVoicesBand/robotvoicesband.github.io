@@ -31,6 +31,8 @@ a{
     font-weight: 600;
     text-decoration: none;
     cursor: pointer;
+        margin-right: 4.98vw;
+
     }    
 a:hover{
         opacity: 0.5;
