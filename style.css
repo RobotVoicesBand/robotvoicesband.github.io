@@ -1,6 +1,6 @@
-@font-face {
+@font-face{
+    src: url(fonts/main.ttf);
     font-family: "main";
-    src: url(main.ttf);
 }
 
 body{
@@ -12,12 +12,9 @@ body{
 
 h1{
     font-family: "main";
-    src: url(main.ttf);
 
 }
 
 h2{
     font-family: "main";
-    src: url(main.ttf);
-
 }
