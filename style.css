@@ -3,6 +3,11 @@
     src: url(main.ttf);
 }
 
+body{
+    padding: 20% 10%;
+    text-align: center;
+}
+
 h1{
     color: pink;
     font-family: "main";
