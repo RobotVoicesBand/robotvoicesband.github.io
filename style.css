@@ -12,8 +12,12 @@ body{
 
 h1{
     font-family: "main";
+    src: url(main.ttf);
+
 }
 
 h2{
     font-family: "main";
+    src: url(main.ttf);
+
 }
