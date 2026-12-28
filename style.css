@@ -88,8 +88,20 @@ footer {
   padding: 60px 0 20px;
 }
 
-.slider-wrapper {
-    position: relative;
-    max-width: 48rem;
-    margin: 0 auto;
+#slide-1 {
+    width: 100vw;          /* 100% of the viewport width */
+    height: 100vw;         /* 100% of the viewport height */
+    object-fit: cover;     /* Scales the image to fill the screen without stretching/distorting */
+    display: block;        /* Removes the tiny white gap at the bottom of inline images */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000000;
+  color: #DB2422; /* Optional: sets default text color to white so it stays readable */
 }
