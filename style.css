@@ -89,8 +89,8 @@ footer {
 }
 
 #slide-1 {
-    width: 100vw;          /* 100% of the viewport width */
-    height: 100vw;         /* 100% of the viewport height */
+    width: 100%;          /* 100% of the viewport width */
+    height: auto;         /* 100% of the viewport height */
     object-fit: cover;     /* Scales the image to fill the screen without stretching/distorting */
     display: block;        /* Removes the tiny white gap at the bottom of inline images */
 }
