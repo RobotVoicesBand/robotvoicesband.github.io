@@ -33,6 +33,7 @@ a{
     cursor: pointer;
         margin-left: 2.49vw;
         margin-right: 2.49vw;
+         transition: opacity 0.2s ease-in-out;
 
     }    
 a:hover{
