@@ -70,11 +70,20 @@ header{
   padding-top: 2.49vw;
 }
 
+/* Replace 'footer' with your site's footer class or ID (e.g., .my-footer) */
 footer {
-    background: url(/images/reskinFooterBG_0.jpg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    padding: 80px 5% 30px; /* Adds top/bottom height and side spacing */
-    min-height: 250px;     /* Guarantees a minimum height for your image */
+  background: url('/images/reskinFooterBG_0.jpg');;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center; /* Keeps the image centered when cropped */
+}
+
+/* Replace '.footerWrapper' with your inner container's class, or remove if not needed */
+.footerWrapper {
+  max-width: 90%;
+  width: 100%;
+  margin: 0 auto;
+  font-size: 14px;
+  line-height: 1.5;
+  padding: 60px 0 20px;
 }
