@@ -105,3 +105,42 @@ body {
   background-color: #000000;
   color: #DB2422; /* Optional: sets default text color to white so it stays readable */
 }
+
+.banner-container {
+  position: relative;
+  width: 100%;
+  height: 100vw; /* Match the cropped height you chose for your image */
+}
+.overlay-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Shifts element back by half its own size for exact centering */
+  text-align: center;
+  color: #ffffff;
+  width: 90%; /* Prevents text from touching screen edges on mobile */
+}
+
+.overlay-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8); /* Improves readability over busy images */
+}
+
+.overlay-content p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* 4. Button styling */
+.cta-button {
+  display: inline-block;
+  padding: 12px 28px;
+  background-color: #5865F2; /* Discord-style blurple, change to any hex color */
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
