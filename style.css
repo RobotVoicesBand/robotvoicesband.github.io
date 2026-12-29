@@ -94,6 +94,13 @@ footer {
     object-fit: cover;     /* Scales the image to fill the screen without stretching/distorting */
     display: block;        /* Removes the tiny white gap at the bottom of inline images */
 }
+#slide-2 {
+    width: 100vw;          /* 100% of the viewport width */
+    height: 60vw;         /* 100% of the viewport height */
+    object-fit: cover;     /* Scales the image to fill the screen without stretching/distorting */
+    display: block;        /* Removes the tiny white gap at the bottom of inline images */
+}
+
 
 * {
   margin: 0;
