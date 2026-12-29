@@ -1,11 +1,11 @@
 @font-face{
       font-family: main;
-    src: url(./fonts/Main.ttf);
+    src: url(../fonts/Main.ttf);
   
 }
 @font-face{
     font-family: web;
-    src: url(./fonts/Web.ttf);
+    src: url(../fonts/Web.ttf);
  
 }
 
