@@ -191,9 +191,6 @@ body {
   transition: opacity 0.2s ease;
 }
 
-.social-col a:hover {
-  opacity: 0.6;
-}
 
 /* Optional Right Logo */
 .footer-logo {
