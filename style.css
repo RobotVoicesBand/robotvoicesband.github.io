@@ -127,5 +127,9 @@ body {
   color: #000;
   text-decoration: none;
   font-weight: bold;
-  transition: background-color 0.2s ease;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.cta-button:hover{
+    opacity: 0.5;
 }
