@@ -76,6 +76,7 @@ header{
   display: block;      /* Removes extra spacing underneath the image */
   margin: 0 auto; 
   padding-top: 2.49vw;
+  padding-bottom: 2.49vw;
 }
 
 
