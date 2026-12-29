@@ -137,7 +137,7 @@ body {
 
 .overlay-content h1 {
     /* Scales smoothly from 4rem on mobile up to 8rem (128px) on large screens */
-    font-size: clamp(8rem, 24vw, 16rem); 
+    font-size: clamp(6rem, 12vw, 16rem); 
     text-transform: uppercase;
     line-height: 1;          /* Prevents giant invisible spacing above/below the text */
 
