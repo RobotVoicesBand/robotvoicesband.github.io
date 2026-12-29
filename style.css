@@ -159,7 +159,53 @@ body {
     line-height: 1;          /* Prevents giant invisible spacing above/below the text */
 
 }
-.social-links {
+.footer-top {
   display: flex;
-  gap: 20px; /* Spacing between each social link */
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+/* Places the two stacked lists side-by-side on the left */
+.social-columns {
+  display: flex;
+  gap: 60px; /* Horizontal space between Column 1 and Column 2 */
+}
+
+.social-col {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px; /* Vertical space between stacked links */
+}
+
+.social-col a {
+  color: #DB2422;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: opacity 0.2s ease;
+}
+
+.social-col a:hover {
+  opacity: 0.6;
+}
+
+/* Optional Right Logo */
+.footer-logo {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #DB2422;
+}
+
+/* Centered Bottom Copyright */
+.footer-bottom {
+  text-align: center;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  color: #DB2422;
 }
