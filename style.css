@@ -133,3 +133,11 @@ body {
 .cta-button:hover{
     opacity: 0.5;
 }
+
+.overlay-content h1 {
+    /* Scales smoothly from 4rem on mobile up to 8rem (128px) on large screens */
+    font-size: clamp(4rem, 12vw, 8rem); 
+    text-transform: uppercase;
+    line-height: 1;          /* Prevents giant invisible spacing above/below the text */
+
+}
