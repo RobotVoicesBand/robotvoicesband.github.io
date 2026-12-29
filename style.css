@@ -69,6 +69,15 @@ header{
   margin: 0 auto; 
   padding-top: 2.49vw;
 }
+#clear-logo {
+  width: auto;        /* Sets the width */
+  height: 8vw;        /* Keeps the original proportions without stretching */
+  border-radius: 8px;  /* Rounds the corners slightly */
+  display: block;      /* Removes extra spacing underneath the image */
+  margin: 0 auto; 
+  padding-top: 2.49vw;
+}
+
 
 /* Replace 'footer' with your site's footer class or ID (e.g., .my-footer) */
 footer {
