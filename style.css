@@ -71,7 +71,7 @@ header{
 }
 #clear-logo {
   width: auto;        /* Sets the width */
-  height: 8vw;        /* Keeps the original proportions without stretching */
+  height: 16vw;        /* Keeps the original proportions without stretching */
   border-radius: 8px;  /* Rounds the corners slightly */
   display: block;      /* Removes extra spacing underneath the image */
   margin: 0 auto; 
